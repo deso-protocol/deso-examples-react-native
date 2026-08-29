@@ -1,15 +1,19 @@
-# OSX
-#
+node_modules/
+.expo/
+dist/
+npm-debug.*
+*.jks
+*.keystore
+
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+
+# macOS
 .DS_Store
 
-# Android/IntelliJ
-#
-build/
-.idea
-.gradle
-local.properties
-*.iml
-*.hprof
-
-# Bundle artifacts
-*.jsbundle
+# Temporary files created by Metro to check the health of the file watcher
+.metro-health-check*
